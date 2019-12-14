@@ -10,14 +10,13 @@ This uses a higher quality filter to soften the shadows, at a slight performance
 
 This enables the so called "Fix" for underground light leaking. The downside of this is that sunlight shining into caves is no longer possible at all with this enabled.
 
+***
 
 ### **Effects**
 
 #### Ambient Occlusion (default On)
 
 This enables or disables shader based ambient occlusion that darkens corners and similarly occluded areas to give the scene more depth.
-
-***
 
 #### Global Illumination (default On, not available in Kappa Lite)
 
@@ -31,6 +30,7 @@ This controls the amount of iterations used to calculate the global Illumination
 
 This controls the maximum radius that the global illumination can affect. Larger values let the bounced light affect objects that are further away, but also have a negative effect on performance.
 
+***
 
 ### **Lights**
 
