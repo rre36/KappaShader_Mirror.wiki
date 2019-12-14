@@ -2,7 +2,7 @@
 
 This setting enables or disables the raymarched volumetric clouds.
 
-#### Samples (default 40 on regular Kappa, 50 on Kappa Lite)
+#### Samples (default 40, default 50 on Kappa Lite)
 
 This setting controls the amount of iterations used to compute the clouds. Higher values result in better quality clouds but at a noticable performance cost.
 The amount of iterations used here only is an average in reality since an adaptive amount of iterations is used based on the distance to the camera. This is being done to improve the overall quality, especially on far clouds, without having to compromise on performance.

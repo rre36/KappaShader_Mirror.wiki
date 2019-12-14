@@ -12,10 +12,10 @@ Through this setting you can control the rotation angle of the sun path to simul
 
 ***
 
-#### HQ Sky Texture Lookup
+#### HQ Sky Texture Lookup (default On)
 
 When enabled a bicubic texture sample is used when sampling the sky instead of a regular biliniear one. This helps with elimitaic slight cubic artifacts on areas with high contrasts (eg. on sunrise).
 
-#### Atmosphere Refraction
+#### Atmosphere Refraction (default On)
 
 This effect simulates the various gas layers of the atmosphere to refract the sun disk in a somewhat realistic manner. The effect is mostly noticable at sunrise/-set.
