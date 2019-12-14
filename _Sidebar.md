@@ -9,6 +9,8 @@
 
 **[World](https://github.com/rre36/kappa_shader_web/wiki/World)**
 
+**[Post](https://github.com/rre36/kappa_shader_web/wiki/Post)**
+
 ***
 #### Resources
 * [Credits and References](https://github.com/rre36/kappa_shader_web/wiki/Credits-and-References)
