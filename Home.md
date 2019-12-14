@@ -1,11 +1,11 @@
 ![Kappa Shader Banner](https://i.postimg.cc/LXMcdxVj/banner.png)
 
-### Welcome to the Wiki of this shader.
+### Welcome to the Wiki of this shader
 
-### The sidebar represents the settings screen-hierarchy, so the settings can be found in the respective screen page.
+**The sidebar represents the settings screen-hierarchy, so the settings can be found in the respective screen page. Since this wiki is still work-in-progress images are mostly missing, but they will be added later on.**
 
-### Since this wiki is still work-in-progress images are mostly missing, but they will be added later on.
 ***
+
 **Recommended Specifications for 1080p**
 
 | Usecase | CPU | RAM (assigned to Java) | GPU | OS |
