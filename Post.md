@@ -33,3 +33,27 @@ This setting allows you to set a manual exposure value instead of relying on the
 #### Exposure (default 14.0)
 
 This setting controls the exposure when Manual Exposure is enabled.
+
+***
+
+### **Camera**
+
+#### Bloom (default On)
+
+This enables or disables bright object "bleeding" into the surrounding image area.
+
+#### Intensity (default 1.0)
+
+This controls how intense the bloom effect is.
+
+#### Motionblur (default On)
+
+This enables or disables the usage of motionblur to make camera movements appear more natural.
+
+#### Samples (default 8)
+
+This controls the amount of iterations used to compute the motionblur. Hiigher values lead to a higher quality blur, at the cost of reducing performance.
+
+#### Size (default 1.0)
+
+This controls the maximum blur size of the motionblur.
