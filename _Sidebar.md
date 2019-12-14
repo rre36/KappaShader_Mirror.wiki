@@ -5,6 +5,8 @@
 * [Clouds](https://github.com/rre36/kappa_shader_web/wiki/Clouds)
 * [Fog](https://github.com/rre36/kappa_shader_web/wiki/Fog)
 
+**[Lighting](https://github.com/rre36/kappa_shader_web/wiki/Lighting)**
+
 ***
 #### Resources
 * [Credits and References](https://github.com/rre36/kappa_shader_web/wiki/Credits-and-References)

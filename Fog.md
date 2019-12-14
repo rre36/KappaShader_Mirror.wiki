@@ -20,7 +20,7 @@ This setting controls the overall fog density. Please note that the density also
 
 ***
 
-#### Water Volume
+#### Water Volume (default On)
 
 This enabled or disables the usage of an accurate water volume calculation. This includes accurate water transmittance of objects inside of behind water and light shafts inside water.
 
