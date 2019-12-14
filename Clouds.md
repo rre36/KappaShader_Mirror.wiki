@@ -36,7 +36,7 @@ The maximum depth of thickness of the planar clouds can be controlled with this 
 
 ***
 
-#### Cloud Godrays (default On, only available in regular Kappa)
+#### Cloud Godrays (default On, not available in Kappa Lite)
 
 This effect uses screen space godrays to simulate crepuscular rays caused by the clouds in the sky.
 

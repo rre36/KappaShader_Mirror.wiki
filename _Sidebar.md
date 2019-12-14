@@ -7,6 +7,8 @@
 
 **[Lighting](https://github.com/rre36/kappa_shader_web/wiki/Lighting)**
 
+**[World](https://github.com/rre36/kappa_shader_web/wiki/World)**
+
 ***
 #### Resources
 * [Credits and References](https://github.com/rre36/kappa_shader_web/wiki/Credits-and-References)
