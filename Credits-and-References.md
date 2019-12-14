@@ -1,6 +1,6 @@
 * Capt Tatsu and his BSL Shaders
   * assisting me with getting the groundwork done
-  * taa, ao and bloom based on BSL
+  * ao based on BSL
 * Chocapic13 and his shaders
   * reference for bloom
 * the "magnificent" Lee
