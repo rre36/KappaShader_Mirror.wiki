@@ -6,16 +6,29 @@
 
 ### Since this wiki is still work-in-progress images are mostly missing, but they will be added later on.
 ***
-### Recommended specs
-| |CPU|GPU|OS|
-|---|---|---|---|
-|**Minimum requirements**<br>(Low Preset)|AMD FX 4100<br>Intel i3 3000<br>or better|AMD or nVidia GPU with OpenGL 4.0 support<br>RX 460/GTX 760 or better|Windows or Linux|
-|**Recommended Specs**<br>(Default/Ultra Preset at 1080p)|AMD Ryzen 5 1600<br>Intel i5 4000<br>or better|AMD RX Vega 56<br>nVidia GTX 1070<br>or better|Windows or Linux|
+**Recommended Specifications for 1080p**
 
-**macOS is not supported! Intel (U)HD Graphics are supported, but expect the performance to be potentially underwhelming.**
+| Usecase | CPU | RAM (assigned to Java) | GPU | OS |
+| --- | --- | --- | --- | --- |
+| Minimum for <br> lowest settings | AMD FX 4100 <br> Intel i3 3000 | 8GB (2GB for Java) | AMD RX 460 <br> nVidia GTX 760 | Windows or Linux |
+| Recommended for <br> Kappa Lite | AMD R5 1600 <br> Intel i5 4000 | 16GB (4GB for Java) | AMD RX 470 <br> nVidia GTX 1050 | Windows or Linux |
+| Recommended for <br> regular Kappa | AMD R5 1600 <br> Intel i5 4000 | 16GB (4GB for Java) | AMD RX Vega 56 <br> nVidia GTX 1070 | Windows or Linux |
+
+While Intel Integrated graphics are mostly supported, performance may not be considered playable at all.
 
 ***
-### Additional support is available here in case you have further questions
+
+**This Matrix is intended to quickly help you determine if your GPU and OS combination is supported.**
+
+| OS/GPU | AMD RX 400 and newer | AMD Radeon 300 and older | Intel (U)HD 600 and newer | Intel HD 4000 and older | nVidia GTX/RTX | nVidia Quadro |
+| --- | --- | --- | --- | --- | --- | --- |
+| Windows | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ |
+| Linux Proprietary Drivers | ❔ | ❔ | n. A. | n. A. | ✔️ | ✔️ |
+| Linux Mesa Drivers | ✔️ | ❔ | ❔ | ❌ | ❌ | ❌ |
+| macOS | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+***
+#### Additional support is available here in case you have further questions
 
 **My Discord server:** [Link](https://discord.gg/y5xzQ6H)<br>
-**The Curseforge page:** [Link](https://www.curseforge.com/minecraft/customization/kappa-shader-by-rre36)
+**The Curseforge page:** [Link](https://www.curseforge.com/minecraft/customization/kappa-shader-by-rre36)<br>
