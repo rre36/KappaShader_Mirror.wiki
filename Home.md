@@ -1,4 +1,4 @@
-![Kappa Shader Banner](https://i.postimg.cc/LXMcdxVj/banner.png)
+![Kappa Shader Banner](https://i.postimg.cc/PrHhmvJm/banner.png)
 
 ### Welcome to the Wiki of this shader
 
