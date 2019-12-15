@@ -11,7 +11,7 @@
 | Usecase | CPU | RAM (assigned to Java) | GPU | OS |
 | --- | --- | --- | --- | --- |
 | Minimum for <br> lowest settings | AMD FX 4100 <br> Intel i3 3000 | 8GB (2GB for Java) | AMD RX 460 <br> nVidia GTX 760 | Windows or Linux |
-| Recommended for <br> Kappa Lite | AMD R5 1600 <br> Intel i5 4000 | 16GB (4GB for Java) | AMD RX 470 <br> nVidia GTX 1050 | Windows or Linux |
+| Recommended for <br> Kappa Lite | AMD R5 1600 <br> Intel i5 4000 | 16GB (4GB for Java) | AMD RX 470 <br> nVidia GTX 1050 <br> Intel G7 Iris Graphics | Windows or Linux |
 | Recommended for <br> regular Kappa | AMD R5 1600 <br> Intel i5 4000 | 16GB (4GB for Java) | AMD RX Vega 56 <br> nVidia GTX 1070 | Windows or Linux |
 
 ***
