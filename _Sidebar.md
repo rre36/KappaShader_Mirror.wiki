@@ -1,6 +1,6 @@
-#### [Home](https://github.com/rre36/kappa_shader_web/wiki)
+**[Home](https://github.com/rre36/kappa_shader_web/wiki)**
 
-#### [Performance Chart](https://github.com/rre36/kappa_shader_web/wiki/Performance-Chart)
+**[Performance Chart](https://github.com/rre36/kappa_shader_web/wiki/Performance-Chart)**
 
 **[Atmosphere](https://github.com/rre36/kappa_shader_web/wiki/Atmosphere)**
 
