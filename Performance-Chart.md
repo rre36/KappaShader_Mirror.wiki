@@ -4,6 +4,8 @@ The GPUs are grouped into performance classes to keep things reasonably tidy. Th
 
 The fist chart is showing dedicated GPUs. The second one accomodates integrated Graphics like Intel HD.
 
+There are usually two fps values given, one for Kappa Lite and one for the regular Kappa version. Both numbers are measured with default settings.
+
 ***
 
 | Performance Class/Resolution | 720p | 1080p | 1440p | 2160p |
