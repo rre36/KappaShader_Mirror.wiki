@@ -43,6 +43,11 @@
   * GLSL 300 and newer guarantee eight framebuffer attachments
 * recursive macros are not allowed, eg. `#define smoothstep(x, low, high) smoothstep(low, high, x)`
 * extensions have to be declared directly after the `#version` directive
+* constants using built-in functions may fail to compile
+  * e.g. `const float f = const_func()`
+  * can be manually implemented as macro
+    * e.g. `#define add(x, y) (x+y)` instead of `float add(float x, float y) {return x + y;}`
+* constants using struct inputs are not supported
 
 # Linux
 
