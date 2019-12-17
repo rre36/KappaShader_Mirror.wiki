@@ -34,6 +34,7 @@
 * GL Extensions will be enabled automatically when used without explicitly being enabled (eg. `GL_ARB_shader_texture_lod` )
 * the usage of geometry shaders on terrain requires external triangulation for quad-geometry (eg. via tesselation shaders)
 * using shadow mipmaps with a shadowmap resolution that is not 2^n can cause a crash on loading
+* function type casting from float to a vector type is apparently supported
 
 ### Intel compiler
 * reserved word `half`
