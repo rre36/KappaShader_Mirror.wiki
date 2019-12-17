@@ -31,3 +31,10 @@ There are usually two fps values given, one for Kappa Lite and one for the regul
 | AMD Vega 6/8 | n. A. | n. A.|
 | AMD Vega 9 | n. A. | n. A.|
 | AMD Vega 10/11 | n. A. | n. A.|
+
+***
+
+#### Testing methodology
+
+Performance testing is done using default settings, 12-16 render distance (depending on the cpu used to avoid bottlenecking), unlimited fps and while standing still to avoid chunkloading to influence the measured gpu performance.
+The view should contain at least 1/3 of terrain. The suggested daytime is 4000 due to some slight performance changes caused by the variable sun angle over the course of the day. The performance test should be done over a time of 30 seconds after chunkloading has completed. Additionally it is suggested to turn around to make sure that the full shadowmap is being rendered. Make sure that the render resolution matches the given resolution you want to test.
