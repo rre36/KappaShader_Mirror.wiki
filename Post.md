@@ -1,6 +1,7 @@
 #### ACES RRT (default Off, not available in Kappa Lite)
 
 This enables the usage of the Reference Rendering Tranform (RRT) for the Academy Color Encoding System (ACES). An approximated fit is used by default due to the performance cost of the full RRT. It is mainly intended for cinematics and screenshots due to the high accuracy.
+Relevant here: [ACES, Oscars.org](https://www.oscars.org/science-technology/sci-tech-projects/aces)
 
 #### Temporal Anti-Aliasing (default On)
 
