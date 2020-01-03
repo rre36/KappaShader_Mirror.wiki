@@ -10,10 +10,10 @@ There are usually two fps values given, one for Kappa Lite and one for the regul
 
 | Performance Class/Resolution | 720p | 1080p | 1440p | 2160p |
 | --- | --- | --- | --- | --- |
-| High-End '19 (RTX 2080S)<br>Enthusiast '18 (RTX 2080Ti) | n. A. | n. A.| n. A. | n. A. |
+| High-End '19 (RTX 2080S)<br>Enthusiast '18 (RTX 2080Ti) | n. A. | n. A.| 120+ **/** 85+ | 90+ **/** 55+ |
 | Mid-High-End '19 (RX 5700XT, RTX 2070S)<br>Enthusiast '17 (GTX 1080Ti) | n. A. | n. A.| n. A. | n. A. |
-| Performance '19 (RX 5700, RTX 2060)<br>High-End '17 (Vega 64, GTX 1080) | n. A. | n. A.| n. A. | n. A. |
-| Midrange '19 (GTX 1660S)<br>Enthusiast '15 (GTX 980Ti) | n. A. | n. A.| n. A. | n. A. |
+| Performance '19 (RX 5700, RTX 2060)<br>High-End '17 (Vega 64, GTX 1080) | n. A. | n. A. | 65+ **/** 45+ | 40+ **/** 25+ |
+| Midrange '19 (GTX 1660S)<br>Enthusiast '15 (GTX 980Ti) | n. A. | 90+ **/** 50+ | n. A. | n. A. |
 | Midrange '17 (RX 580, GTX 1060)<br>High-End '14 (Fury X, GTX 980) | n. A. | n. A.| n. A. | n. A. |
 | Budget '19 (GTX 1650)<br>Performance '14 (GTX 970) | n. A. | n. A.| n. A. | n. A. |
 | Budget '17 (GTX 1050) | n. A. | n. A.| n. A. | n. A. |
