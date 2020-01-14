@@ -18,7 +18,7 @@
 
 **This Matrix is intended to quickly help you determine if your GPU and OS combination is supported.**
 
-| OS/GPU | AMD RX 400 and newer | AMD Radeon 300 and older | Intel (U)HD 600 / Iris 500 and newer | Intel HD 4000 / Iris 5000 and older | nVidia GTX/RTX | nVidia Quadro |
+| OS/GPU | AMD RX 400 and newer | AMD Radeon 300 and older | Intel (U)HD 600 / Iris 500 and newer | Intel HD 5000 / Iris 5000 and older | nVidia GTX/RTX | nVidia Quadro |
 | --- | --- | --- | --- | --- | --- | --- |
 | Windows | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ |
 | Linux Proprietary Drivers | ❔ | ❔ | n. A. | n. A. | ✔️ | ✔️ |
