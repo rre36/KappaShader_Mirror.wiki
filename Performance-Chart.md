@@ -6,6 +6,7 @@ The fist chart is showing dedicated GPUs. The second one accomodates integrated 
 
 There are usually two fps values given, one for Kappa Lite and one for the regular Kappa version. Both numbers are measured with default settings.
 
+The values are valid for Kappa 2.x.
 ***
 
 | Performance Class/Resolution | 720p | 1080p | 1440p | 2160p |
