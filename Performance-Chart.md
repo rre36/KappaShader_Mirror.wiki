@@ -37,6 +37,6 @@ The values are valid for Kappa 2.x.
 
 #### Testing methodology
 
-Performance testing is done using default settings, 10-16 render distance (depending on the cpu used to avoid bottlenecking), unlimited fps and while standing still to avoid chunkloading to influence the measured gpu performance.
+Performance testing is done using default settings, 10-12 render distance (depending on the cpu used to avoid bottlenecking), unlimited fps and while standing still to avoid chunkloading to influence the measured gpu performance.
 The view should contain at least 1/3 of terrain. The suggested daytime is 4000 due to some slight performance changes caused by the variable sun angle over the course of the day. The performance test should be done over a time of 30 seconds after chunkloading has completed. Additionally it is suggested to turn around to make sure that the full shadowmap is being rendered. Make sure that the render resolution matches the given resolution you want to test.
 A untouched and perhaps freshly generated map is suggested, ideally testing is done when having a regular forest biome or a plains biome with a forst in view to represent the average map.
