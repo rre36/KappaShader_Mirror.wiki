@@ -16,7 +16,7 @@ The values are valid for Kappa 2.x.
 | Performance '19 (RX 5700, RTX 2060)<br>High-End '17 (Vega 64, GTX 1080) | n. A. | 65+ **/** 45+ | 40+ **/** 25+ |
 | Midrange '19 (GTX 1660S)<br>Enthusiast '15 (GTX 980Ti) | 90+ **/** 50+ | n. A. | n. A. |
 | Midrange '17 (RX 580, GTX 1060)<br>High-End '14 (Fury X, GTX 980) | n. A.| n. A. | n. A. |
-| Budget '19 (GTX 1650)<br>Performance '14 (GTX 970) | n. A. **/** 30+ | n. A. | n. A. |
+| Budget '19 (GTX 1650)<br>Performance '14 (GTX 970) | 45+ **/** 30+ | n. A. | n. A. |
 | Budget '17 (GTX 1050) | n. A.| n. A. | n. A. |
 
 ***
