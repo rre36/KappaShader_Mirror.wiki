@@ -15,7 +15,7 @@
 * GL Extension `#extension GL_EXT_gpu_shader4 : enable` is required for specific operations, even on GL300 and newer (eg. `texelFetch()` )
 * NaNs may occur when not clamping the framebuffer used for the main scene color, especially on blacks
   * doing a clamp with a minimum of `1.0/k` on said buffer fixes the issue, with k being the maximum amount of discreete values supported by the current buffer precision (eg. 255.0 on 8bit and 65535.0 on 16bit)
-* normalizing a vector where all components are zero might result in NaN's
+* normalizing a vector where all components are zero results in NaN's
 
 ### AMD compiler
 
