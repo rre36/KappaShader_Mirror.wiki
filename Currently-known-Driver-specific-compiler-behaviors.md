@@ -14,7 +14,7 @@
 * GL Extensions have to be explicitly enabled (eg. `GL_ARB_shader_texture_lod` )
 * GL Extension `#extension GL_EXT_gpu_shader4 : enable` is required for specific operations, even on GL300 and newer (eg. `texelFetch()` )
 * NaNs may occur when not clamping the framebuffer used for the main scene color, especially on blacks
-  * doing a clamp with a minimum of `1.0/k` on said buffer fixes the issue, with k being the maximum amount of dicreete values supported by the current buffer precision (eg. 255.0 on 8bit and 65535.0 on 16bit)
+  * doing a clamp with a minimum of `1.0/k` on said buffer fixes the issue, with k being the maximum amount of discreete values supported by the current buffer precision (eg. 255.0 on 8bit and 65535.0 on 16bit)
 * normalizing a vector where all components are zero might result in NaN's
 
 ### AMD compiler
@@ -53,8 +53,8 @@
 # Linux
 
 ### AMD (Mesa)
-* only GLSL 110, 120, 130, 100 es, 300 es, 310 es, and 320 es are supported (possibly only affects APUs)
-  * on Polaris/Vega based card: GL 430 compatibility is available
+* only GLSL 110, 120, 130, 100 es, 300 es, 310 es, and 320 es are supported (possibly only affects APUs, update on this?)
+  * on Polaris/Vega based cards GL 430 compatibility is available
 * `EXT_gpu_shader_4` is not supported
   * certain features can be achieved with different extensions
 
