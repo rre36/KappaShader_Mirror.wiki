@@ -50,6 +50,10 @@
     * e.g. `#define add(x, y) (x+y)` instead of `float add(float x, float y) {return x + y;}`
 * constants using struct inputs are not supported
 
+# macOS
+
+* Lust leave it alone, just don't even bother
+
 # Linux
 
 ### AMD (Mesa)
