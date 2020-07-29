@@ -61,6 +61,8 @@
   * on Polaris/Vega based cards GL 430 compatibility is available
 * `EXT_gpu_shader_4` is not supported
   * certain features can be achieved with different extensions
+* if an image has LOD's enabled but gets overwritten in the next pass the LODs from the previous pass are still bound
+  * this can lead to wrong information being read unless the LOD to be read from is explicitly declared (textureLod())
 
 ### nVidia (proprietary)
 * same as on windows
