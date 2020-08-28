@@ -16,6 +16,7 @@
 * NaNs may occur when not clamping the framebuffer used for the main scene color, especially on blacks
   * doing a clamp with a minimum of `1.0/k` on said buffer fixes the issue, with k being the maximum amount of discreete values supported by the current buffer precision (eg. 255.0 on 8bit and 65535.0 on 16bit)
 * normalizing a vector where all components are zero results in NaN's
+* implicit casts from (u)int to float may fail to compile
 
 ### AMD compiler
 
